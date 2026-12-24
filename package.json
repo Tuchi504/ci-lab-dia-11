@@ -1,0 +1,9 @@
+{
+  "name": "ci-lab-dia-11",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laboratorio del Día 11: Primer pipeline de CI con Github Actions",
+  "scripts": {
+    "test": "node --test"
+  }
+}

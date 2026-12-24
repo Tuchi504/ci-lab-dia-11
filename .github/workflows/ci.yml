@@ -1,0 +1,27 @@
+name: CI - Tests de Calculadora
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Ejecutar pruebas en Node 22
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Descargar el código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node_version: '22'
+      
+      - name: Instalar dependencias de forma reproducible
+        run: npm ci
+     
+      - name: Ejecutar suite de pruebas
+        run: npm test
