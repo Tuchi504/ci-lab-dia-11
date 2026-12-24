@@ -11,7 +11,7 @@ function multiplicar(a, b) {
 }
 
 function dividir(a, b) {
-  return a - b; //Bug intencional
+  return a / b;
 }
 
 module.exports = { sumar, restar, multiplicar, dividir };
