@@ -1,6 +1,6 @@
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
-const { sumar, restar, multiplicar } = require('../src/calculadora');
+const { sumar, restar, multiplicar, dividir } = require('../src/calculadora');
 
 describe('calculadora', () => {
   it ('suma dos números correctamente', () => {
@@ -13,5 +13,9 @@ describe('calculadora', () => {
 
   it ('multiplica dos números correctamente', () => {
     assert.equal(multiplicar(3, 7), 21);
+  });
+  
+  it ('divide dos números correctamente', () => {
+    assert.equal(dividir(10, 2), 5);
   });
 });

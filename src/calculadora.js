@@ -10,4 +10,8 @@ function multiplicar(a, b) {
   return a * b;
 }
 
-module.exports = { sumar, restar, multiplicar };
+function dividir(a, b) {
+  return a / b;
+}
+
+module.exports = { sumar, restar, multiplicar, dividir };
