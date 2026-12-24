@@ -25,3 +25,23 @@ jobs:
      
       - name: Ejecutar suite de pruebas
         run: npm test
+
+  check-docs:
+    name: Verificar documentación
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Descargar el código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificación de README.md
+        run: test -s README.md
+
+  ci-summary:
+    name: Resumen de CI
+    runs-on: ubuntu-latest
+    needs: [test, check-docs]
+
+    steps:
+      - name: Mensaje de confirmación
+        run: echo "Se completaron todas las pruebas."
